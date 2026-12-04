@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan Akikah Emir Zayyan Antarazka</title>
+<meta name="description" content="Tasyakuran Akikah Emir Zayyan Antarazka — Minggu, 6 Desember 2026.">
+<meta property="og:title" content="Undangan Akikah Emir Zayyan Antarazka">
+<meta property="og:description" content="Tasyakuran Akikah — Minggu, 6 Desember 2026. Buka undangan untuk melihat detail acara.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#F2EAD6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌙</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  <span class="spark" style="top:12%;left:16%;animation-delay:0s"></span>
+  <span class="spark" style="top:22%;right:14%;animation-delay:-2s"></span>
+  <span class="spark" style="top:64%;left:9%;animation-delay:-4s"></span>
+  <span class="spark" style="top:78%;right:18%;animation-delay:-1s"></span>
+  <span class="spark" style="top:46%;right:7%;animation-delay:-3s"></span>
+</div>
+
+<main class="cover">
+  <!-- Pola bintang geometris (khatam) yang berputar pelan -->
+  <svg class="khatam" viewBox="0 0 600 600" fill="none" stroke="#B89A5B" aria-hidden="true">
+    <g stroke-width="1">
+      <rect x="130" y="130" width="340" height="340"/>
+      <rect x="130" y="130" width="340" height="340" transform="rotate(45 300 300)"/>
+      <rect x="190" y="190" width="220" height="220"/>
+      <rect x="190" y="190" width="220" height="220" transform="rotate(45 300 300)"/>
+      <circle cx="300" cy="300" r="240" stroke-dasharray="2 8"/>
+      <circle cx="300" cy="300" r="290" opacity=".6"/>
+    </g>
+  </svg>
+
+  <p class="kicker" style="--i:0">UNDANGAN AKIKAH</p>
+
+  <svg class="ornament" style="--i:1" viewBox="0 0 54 54" fill="currentColor" aria-hidden="true">
+    <path d="M32 6.5A20 20 0 1 0 32 47.5A16 16 0 1 1 32 6.5Z"/>
+    <path d="M42 14l2.2 5.8L50 22l-5.8 2.2L42 30l-2.2-5.8L34 22l5.8-2.2z"/>
+  </svg>
+
+  <p class="bismillah" style="--i:2">Bismillahirrahmanirrahim</p>
+  <h1 class="display title" style="--i:3">Tasyakuran Akikah</h1>
+
+  <figure class="photo" id="photoFrame" style="--i:4">
+    <div class="photo-inner">
+      <img id="photoImg" alt="Foto Emir Zayyan Antarazka" decoding="async">
+      <div class="photo-ph">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="5" y="11" width="38" height="28" rx="6"/><circle cx="24" cy="25" r="7"/><path d="M17 11l2.5-4h9L31 11"/>
+        </svg>
+        <span>Foto bayi</span>
+      </div>
+    </div>
+  </figure>
+
+  <h2 class="name baby" style="--i:5" data-fill="namaBayi">Emir Zayyan Antarazka</h2>
+  <p class="sub" style="--i:6">Putra tercinta kami</p>
+  <p class="date" style="--i:7">Minggu, 6 Desember 2026</p>
+
+  <a class="btn btn-primary pulse" style="--i:8" href="undangan.html" data-nav>
+    Buka Undangan
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+  </a>
+
+  <!-- Hanya tampil jika alamat diakhiri ?admin=1 -->
+  <div class="admin" id="adminBar" hidden style="--i:9">
+    <button class="btn btn-ghost" type="button" id="pickBtn">Ganti Foto</button>
+    <input type="file" id="fileInput" accept="image/*" hidden>
+    <p id="adminNote"></p>
+  </div>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+<script src="js/music.js"></script>
+</body>
+</html>
